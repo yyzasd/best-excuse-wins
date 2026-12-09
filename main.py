@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Sorry — I spent the last hour perfecting my apology for missing the deadline; it has three drafts and a subject line I'm proud of."
+TEXT = "I missed it because I spent the last hour perfecting this apology — three drafts, and the subject line alone took forty minutes."
 
 
 def main() -> None:
